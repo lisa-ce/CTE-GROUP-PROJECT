@@ -10,13 +10,13 @@ public class Parser {
             return false;
         }
 
-        if (line.contains(";")) {
-            System.out.println("Syntax Error: Semicolon not allowed.");
+        if (line.endsWith(";")) {
+            System.out.println("Syntax Error: Semicolon at the end of a line is not allowed.");
             return false;
         }
 
         if (line.matches(".*\\d.*")) {
-            System.out.println("Syntax Error: Numbers not allowed.");
+            System.out.println("Syntax Error: Numbers are not allowed.");
             return false;
         }
 

@@ -23,8 +23,8 @@ public class Main {
             System.out.println("Processing Line: " + line);
 
             if (!Lexer.analyze(line)) continue;
-            if (!SemanticAnalyzer.check(line)) continue;
             if (!Parser.parse(line)) continue;
+            if (!SemanticAnalyzer.check(line)) continue;
 
             if (line.equals("LET G = a + c") ||
                     line.equals("M = A/B+C") ||
