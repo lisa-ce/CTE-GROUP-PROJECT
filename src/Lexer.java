@@ -7,7 +7,7 @@ public class Lexer {
             return false;
         }
 
-        // Add spaces around operators and symbols
+
         line = line.replaceAll("([=+\\-*/(),])", " $1 ");
 
         String[] tokens = line.trim().split("\\s+");

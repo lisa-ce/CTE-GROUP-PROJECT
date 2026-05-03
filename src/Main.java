@@ -16,7 +16,7 @@ public class Main {
                 "END"
         };
 
-        // LINE-BY-LINE PROCESSING
+
         for (String line : program) {
 
             System.out.println("\n==============================");
@@ -39,7 +39,7 @@ public class Main {
             }
         }
 
-        //  FULL PROGRAM PROCESSING (SECOND REQUIREMENT)
+
         System.out.println("\n==============================");
         System.out.println("FULL PROGRAM ANALYSIS");
 
