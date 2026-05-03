@@ -1,0 +1,103 @@
+
+--- Step Mode Started ---
+
+====================
+Line: BEGIN
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+
+====================
+Line: INTEGER A, B, C, E, M, N, G, H, I, a, c
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+
+====================
+Line: INPUT A, B, C
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+
+====================
+Line: LET B = A */ M
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax Error
+
+====================
+Line: LET G = a + c
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+ICR Stage
+Code Generation
+Optimization
+Binary Output
+
+====================
+Line: temp = <s%**h - j / w +d +*$&;
+Lexical: ✔ OK
+Semantic Error
+
+====================
+Line: M = A/B+C
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+ICR Stage
+Code Generation
+Optimization
+Binary Output
+
+====================
+Line: N = G/H-I+a*B/c
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+ICR Stage
+Code Generation
+Optimization
+Binary Output
+
+====================
+Line: WRITE M
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+
+====================
+Line: WRITEE F;
+Lexical Error
+
+====================
+Line: END
+Lexical: ✔ OK
+Semantic: ✔ OK
+Syntax: ✔ OK
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
+
+✔ Compilation Finished
